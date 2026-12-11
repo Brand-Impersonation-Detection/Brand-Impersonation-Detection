@@ -1,5 +1,7 @@
 # Datasets for the Automated Brand Impersonation Detector
 
+Download the dataset: [datasets.zip](https://github.com/Brand-Impersonation-Detection/Brand-Impersonation-Detection/releases/download/v1.0/datasets.zip)
+
 The pages used to evaluate the classification stages in the article (Table 1, Section "Datasets"), and the code that generated or collected them. There are 3,324 pages in 11 groups. Each page is a 1280×1600 JPEG screenshot of the rendered page (the top 1,600 px; synthetic clones are full-page renders and can be a little taller), plus its HTML source where we have it.
 
 > **Safety.** `real_data/` and `urlscan/` contain real phishing pages, and the synthetic and evasion HTML files are working credential-harvesting pages. Open the HTML only in an isolated browser with no network access, and never enter real credentials. The real-world pages ship without their URLs.
