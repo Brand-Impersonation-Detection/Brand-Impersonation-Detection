@@ -2,8 +2,6 @@
 
 The pages used to evaluate the classification stages in the article (Table 1, Section "Datasets"), and the code that generated or collected them. There are 3,324 pages in 11 groups. Each page is a 1280×1600 JPEG screenshot of the rendered page (the top 1,600 px; synthetic clones are full-page renders and can be a little taller), plus its HTML source where we have it.
 
-The protected brand is **OTP Bank** (Hungary). The national top-level domain is `.hu`.
-
 > **Safety.** `real_data/` and `urlscan/` contain real phishing pages, and the synthetic and evasion HTML files are working credential-harvesting pages. Open the HTML only in an isolated browser with no network access, and never enter real credentials. The real-world pages ship without their URLs.
 
 ## Layout
@@ -47,6 +45,8 @@ The offline steps were checked against the released files. Replaying the stored 
 | Public scan service (urlscan.io): brand clones | 7 | phishing | no | `urlscan/` | 8 |
 | Public scan service: other brands | 3 | not scored | no | `urlscan/` | 8 |
 
+The protected brand is **OTP Bank** (Hungary). The national top-level domain is `.hu`.
+
 **`datasets/index.csv`** lists every page once:
 
 | Column | Meaning |
@@ -76,5 +76,3 @@ The notebook explains each method in detail above its cell. In short:
 - The raw labelling export (it has URLs and annotator data), the raw urlscan captures, and the full-page crawl captures. The notebook cells that use them say what they expect.
 - The LLM request cache and API keys. The notebook reads the key from the environment.
 
-## License and citation
-[license] · [citation, after review]
